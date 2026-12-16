@@ -229,10 +229,4 @@ JOJO includes several software-level safety mechanisms:
 
 **Yasmin Badran**
 
-Computer Science Student  
-AI & Data Science
-
-GitHub: [@yasminbadran](https://github.com/yasminbadran)
-
----
 
