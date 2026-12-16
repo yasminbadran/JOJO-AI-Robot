@@ -1,4 +1,4 @@
-# 🤖 JOJO AI Robot
+#  JOJO AI Robot
 
 An AI-powered smart robot project that integrates **Robotics, Artificial Intelligence, Computer Vision, Hand Tracking, Object Detection, and Voice Interaction** into one interactive system.
 
@@ -6,7 +6,7 @@ JOJO is designed to support multiple robot control modes through a local web-bas
 
 ---
 
-## 📌 Project Overview
+##  Project Overview
 
 JOJO AI Robot is a multi-mode robotic system that connects an ESP32-based robot with a Python application running on a computer.
 
@@ -14,45 +14,45 @@ The application provides a web dashboard for controlling the robot, viewing its 
 
 The project explores how AI and computer vision can be integrated with robotics to create an interactive and intelligent robotic experience.
 
-## ✨ Features
+##  Features
 
-### 🎮 1. Manual Robot Control
+###  1. Manual Robot Control
 - Control robot movement through dashboard buttons or keyboard input.
 - Support for forward, backward, left, right, and stop commands.
 - Real-time communication with the robot.
 
-### 🛣️ 2. IR Sensor Line Following
+###  2. IR Sensor Line Following
 - Line-following mode using IR sensors.
 - Arduino-based automatic movement control.
 
-### 👁️ 3. AI Camera-Based Line Tracking
+###  3. AI Camera-Based Line Tracking
 - Detect and track a line using the robot camera.
 - Process camera frames using OpenCV.
 - Estimate the line position to determine movement direction.
 
-### ✋ 4. Hand Gesture Control
+###  4. Hand Gesture Control
 - Use the computer's webcam to track hand movements.
 - Detect hand landmarks using MediaPipe.
 - Control robot steering through hand gestures.
 
-### 🎯 5. AI Object Detection
+###  5. AI Object Detection
 - Detect objects in the robot camera feed using YOLO11.
 - Display detected objects and bounding boxes.
 - Enable optional object detection through the dashboard.
 
-### 🚶 6. Follow Me Mode
+###  6. Follow Me Mode
 - Detect a visible person using YOLO11.
 - Estimate the person's position and apparent size in the camera frame.
 - Adjust robot movement based on the detected person's position.
 
-### 🎙️ 7. JOJO Voice Assistant
+###  7. JOJO Voice Assistant
 - Interact with JOJO using voice or text.
 - Support Arabic and English input.
 - Speech recognition using Local Whisper or Google Speech Recognition.
 - Generate AI responses using the local Ollama model `qwen2.5:3b`.
 - Optional text-to-speech responses.
 
-### 🌐 8. Web-Based Dashboard
+###  8. Web-Based Dashboard
 A local interactive dashboard that includes:
 
 - Drive Control
@@ -68,7 +68,7 @@ The dashboard also displays the robot camera feed and connection status.
 
 ---
 
-## 🛠️ Technologies & Tools
+##  Technologies & Tools
 
 | Technology | Purpose |
 |---|---|
@@ -88,7 +88,7 @@ The dashboard also displays the robot camera feed and connection status.
 
 ---
 
-## 📂 Project Structure
+##  Project Structure
 
 ```text
 JOJO-AI-Robot/
@@ -177,7 +177,7 @@ python JOJO_VOICE_FIXED.py --webcam 1
 
 ---
 
-## 🎥 Project Demo
+##  Project Demo
 
 Watch the project demonstration:
 
@@ -187,7 +187,7 @@ The demonstration will showcase the web dashboard and the available robot contro
 
 ---
 
-## 🔒 Safety Features
+##  Safety Features
 
 JOJO includes several software-level safety mechanisms:
 
@@ -202,7 +202,7 @@ JOJO includes several software-level safety mechanisms:
 
 ---
 
-## ⚠️ Important Notes & Limitations
+##  Important Notes & Limitations
 
 - The Python dashboard runs locally on the computer at `127.0.0.1:8765`.
 - The ESP32 firmware is required for robot camera streaming and movement communication.
@@ -214,7 +214,7 @@ JOJO includes several software-level safety mechanisms:
 
 ---
 
-## 🚀 Future Improvements
+##  Future Improvements
 
 - Improve object tracking and target selection.
 - Enhance navigation and obstacle detection.
@@ -225,7 +225,7 @@ JOJO includes several software-level safety mechanisms:
 
 ---
 
-## 👩‍💻 Author
+##  Author
 
 **Yasmin Badran**
 
@@ -236,6 +236,3 @@ GitHub: [@yasminbadran](https://github.com/yasminbadran)
 
 ---
 
-⭐ If you find this project interesting, feel free to explore the repository!
-
-**Building, Learning, and Exploring AI & Robotics.** 🤖
