@@ -111,7 +111,7 @@ JOJO-AI-Robot/
 
 ---
 
-## ⚙️ Installation & Setup
+##  Installation & Setup
 
 ### 1. Clone the Repository
 
@@ -181,7 +181,7 @@ python JOJO_VOICE_FIXED.py --webcam 1
 
 Watch the project demonstration:
 
-**Website Dashboard Demo:** https://www.mediafire.com/file/78va7s5skywhk1g/YasminBadran+aii+carr.mp4/file).
+**Website Dashboard Demo:** https://www.mediafire.com/file/78va7s5skywhk1g/YasminBadran+aii+carr.mp4/file .
 
 The demonstration will showcase the web dashboard and the available robot control features.
 
